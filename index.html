@@ -1,0 +1,389 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="description" content="The New Butter offers a unique pop-up dining experience with beautiful food, memorable events, and personalized service.">
+
+    <title>The New Butter | Pop-Up Dining</title>
+
+    <style>
+
+        /* GENERAL PAGE STYLE */
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #292929;
+            background-color: #eee8dc;
+            background-image: url("images/background.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        /* MAIN CONTAINER */
+
+        .container {
+            width: 95%;
+            max-width: 1100px;
+            margin: 25px auto;
+            padding: 25px;
+            background-color: rgba(255, 255, 255, 0.72);
+            border-radius: 20px;
+            min-height: 100vh;
+        }
+
+        /* HEADER */
+
+        header {
+            text-align: center;
+            padding: 35px 10px;
+            background-color: rgba(35, 35, 35, 0.85);
+            border-radius: 50%;
+            margin-bottom: 25px;
+        }
+
+        header h1 {
+            color: #e5ad19;
+            font-family: Georgia, serif;
+            font-style: italic;
+            font-size: 42px;
+            margin: 0;
+        }
+
+        header p {
+            color: white;
+            font-size: 16px;
+        }
+
+        /* NAVIGATION */
+
+        nav {
+            background-color: rgba(30, 30, 30, 0.85);
+            text-align: center;
+            padding: 15px;
+            border-radius: 25px;
+            margin-bottom: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            margin: 0 15px;
+        }
+
+        nav a:hover {
+            color: #e5ad19;
+        }
+
+        /* SECTION STYLE */
+
+        section {
+            background-color: rgba(120, 125, 145, 0.55);
+            padding: 25px;
+            margin-bottom: 25px;
+            text-align: center;
+            border-radius: 5px;
+        }
+
+        h2 {
+            color: #e5ad19;
+            font-family: Georgia, serif;
+            font-style: italic;
+            font-size: 38px;
+            margin-top: 0;
+        }
+
+        /* ABOUT SECTION */
+
+        #home p {
+            line-height: 1.6;
+            font-size: 16px;
+        }
+
+        blockquote {
+            font-style: italic;
+            font-size: 17px;
+            margin: 20px auto;
+            max-width: 700px;
+        }
+
+        /* FOOD GALLERY */
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border: 3px solid white;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.03);
+        }
+
+        /* VIDEO */
+
+        iframe {
+            width: 100%;
+            max-width: 650px;
+            height: 350px;
+            border: none;
+        }
+
+        /* CONTACT FORM */
+
+        form {
+            max-width: 450px;
+            margin: auto;
+            text-align: left;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0;
+            border: 1px solid #999;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        input[type="submit"] {
+            background-color: #d6a21a;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #98700d;
+        }
+
+        /* FOOTER */
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: rgba(35, 35, 35, 0.85);
+            color: white;
+            border-radius: 5px;
+        }
+
+        /* MOBILE RESPONSIVE DESIGN */
+
+        @media screen and (max-width: 600px) {
+
+            header h1 {
+                font-size: 28px;
+            }
+
+            nav a {
+                font-size: 14px;
+                margin: 0 6px;
+            }
+
+            .gallery {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .gallery img {
+                height: 130px;
+            }
+
+            iframe {
+                height: 220px;
+            }
+
+            h2 {
+                font-size: 30px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+
+    <header id="top">
+        <h1>✿ The New Butter ✿</h1>
+        <p>A Unique Pop-Up Dining Experience</p>
+    </header>
+
+
+    <!-- NAVIGATION MENU -->
+
+    <nav>
+        <a href="#home">HOME</a>
+        <a href="#gallery">GALLERY</a>
+        <a href="#video">VIDEO</a>
+        <a href="#contact">CONTACT</a>
+    </nav>
+
+
+    <!-- HOME / ABOUT SECTION -->
+
+    <section id="home">
+
+        <h2>About</h2>
+
+        <p>
+            Welcome to The New Butter!
+
+            Join Chef Forest Moher and our wonderful staff
+            as we host a dining experience you won't soon forget.
+
+            Each event is catered to your exact needs and
+            can even take place in your own home or event space.
+        </p>
+
+        <blockquote>
+            "Good food brings people together and creates
+            memories that last forever."
+        </blockquote>
+
+        <p>
+            Contact us below to start planning your event today!
+        </p>
+
+    </section>
+
+
+    <!-- PHOTO GALLERY SECTION -->
+
+    <section id="gallery">
+
+        <h2>Our Gallery</h2>
+
+        <p>Take a look at some of our delicious creations.</p>
+
+        <div class="gallery">
+
+            <img src="images/food1.jpg" alt="Beautiful plated food">
+
+            <img src="images/food2.jpg" alt="Chef's special dish">
+
+            <img src="images/food3.jpg" alt="Freshly prepared meal">
+
+            <img src="images/food4.jpg" alt="Fine dining presentation">
+
+            <img src="images/food5.jpg" alt="Restaurant dinner plate">
+
+            <img src="images/food6.jpg" alt="Delicious dessert">
+
+        </div>
+
+    </section>
+
+
+    <!-- VIDEO SECTION -->
+
+	<section id="video">
+
+    <h2>Our Dining Experience</h2>
+
+    <p>Discover the art of fine dining.</p>
+
+    <iframe
+        width="560"
+        height="315"
+        src="https://www.youtube.com/embed/_0UV46Uuu1g?start=9"
+        title="Our Dining Experience"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+    </iframe>
+
+</section>
+    <!-- CONTACT FORM -->
+
+    <section id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>
+            Please contact us to start planning your
+            special event today!
+        </p>
+
+        <form action="" method="post">
+
+            <label for="name">Name:</label>
+
+            <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your name"
+                required>
+
+            <label for="email">Email:</label>
+
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email"
+                required>
+
+            <label for="phone">Phone Number:</label>
+
+            <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="Enter your phone number">
+
+            <label for="message">Your Message:</label>
+
+            <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Tell us about your event...">
+            </textarea>
+
+            <input type="submit" value="Submit">
+
+        </form>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>The New Butter | Pop-Up Dining Experience</p>
+
+        <p>Thank you for visiting our website!</p>
+
+        <p>&copy; 2026 The New Butter. All Rights Reserved.</p>
+
+        <a href="#top" style="color: #e5ad19;">
+            Back to Top
+        </a>
+
+    </footer>
+
+</div>
+
+</body>
+</html>
